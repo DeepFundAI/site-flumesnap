@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://flumesnap.deepfundai.com/sitemap.xml
